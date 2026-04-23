@@ -1,6 +1,5 @@
-// "use client";
-import Link from "next/link";
 import React from "react";
+import Link from "next/link";
 import Image from "next/image";
 
 const Navbar = () => {
@@ -8,13 +7,19 @@ const Navbar = () => {
     <header>
       <nav>
         <Link href="/" className="logo">
-          <Image src="/icons/logo.png" alt="logo" width={24} height={24} />
+          <Image
+            src="/icons/logo.png"
+            alt="logo"
+            width={24}
+            height={24}
+          ></Image>
 
-          <p>DevEvent</p>
+          <p>Dev Events</p>
         </Link>
+
         <ul>
           <Link href="/">Home</Link>
-          <Link href="/">Events</Link>
+          <Link href="/">Event</Link>
           <Link href="/">Create Event</Link>
         </ul>
       </nav>
